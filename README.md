@@ -1,7 +1,7 @@
 # Song Recommendation Tool for DJs
 
 A Streamlit app that scores every song in a library by how well it would mix out of the
-tracki you are currently playing, then sorts the library by that score. Pick a track, and the
+track you are currently playing, then sorts the library by that score. Pick a track, and the
 list reorders itself around it.
 
 ## Why these features
