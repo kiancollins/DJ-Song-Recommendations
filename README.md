@@ -38,7 +38,7 @@ The score splits into two halves, because the features do two different jobs.
 | Danceability | 0.35 |
 | Liveness | 0.05 |
 
-The two combine as `0.6 x closeness + 0.4 x ranking`.
+The two combine as `(0.6 x closeness) + (0.4 x ranking)`.
 
 ### Tempo is banded
 
